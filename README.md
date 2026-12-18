@@ -8,4 +8,4 @@ still we will add a lot of stuff (javaScript are not done. Yet).
 
 ## !!! you just visit the website by clicking the below link !!!
 
-Your site is live at https://kpyrotic.github.io/e-comWeb/
+Your site is live at https://Kpyrotic.github.io/e-comWeb/
