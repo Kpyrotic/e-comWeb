@@ -7,4 +7,4 @@ files Updated on 10-Sep-2024
 still we will add a lot of stuff (javaScript are not done. Yet).
 
 !!! you just visit the website by clicking the below link !!!
-https://002pal.github.io/e-comWeb/
+https://kpyrotic.github.io/e-comWeb/
